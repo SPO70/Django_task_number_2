@@ -4,14 +4,14 @@ from django.core.exceptions import ValidationError
 import os
 
 
-# Валидатор размера файла.
+# Валидатор размера файла
 def validate_file_size(value):
     filesize = value.size
-    if filesize > 2 * 1024 * 1024:
+    if filesize > 2 ** 21:
         raise ValidationError("Размер не должен превышать 2 МБ.")
 
 
-# Валидатор размера и расширения.
+# Валидатор размера и расширения
 def validate_image_extension_and_size(value):
     validate_file_size(value)
     valid_extensions = ['.jpg', '.jpeg', '.png', '.bmp']

@@ -192,3 +192,26 @@ form {
     text-align: center;
     padding: 30px;
 }
+
+
+/* Комментарий администратора */
+.admin-comment {
+    max-width: 250px;
+    overflow-wrap: anywhere;
+    padding: 10px;
+}
+
+/* Изображение готового дизайна */
+.user-design-image {
+    width: 180px;
+    height: 140px;
+    object-fit: contain;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Текст, если информация отсутствует */
+.muted {
+    color: grey;
+    font-size: 13px;
+}

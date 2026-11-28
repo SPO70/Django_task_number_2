@@ -2,6 +2,12 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+
+}
+
+.image_complite {
+    max-width: 300px !important;
+    height: 250px !important;
 }
 
 /*base.html*/
@@ -10,17 +16,17 @@
 }
 
 header {
-
-    background-color: #7782ff;
+    background-color: #9f8170;
 }
 
 header > nav {
     display: flex;
     height: 75px;
     margin: auto;
-    justify-content: space-around;
     align-content: center;
     flex-wrap: wrap;
+    gap: 1rem;
+    padding-left: 25px;
 }
 
 header > nav > div {
@@ -84,7 +90,14 @@ a:hover,
     display: flex;
     flex-wrap: wrap;
     gap: 25px;
+    border: 2px solid #9f8170;
+    padding: 2rem;
 
+}
+
+.one-card {
+    border: 2px solid #9f8170;
+    padding: 0.5rem;
 }
 
 .request-item {
@@ -109,11 +122,12 @@ a:hover,
 }
 
 footer {
-    background-color: #7782ff;
+    background-color: #9f8170;
     color: white;
 }
 
 .footer-container {
+    padding-top: 10px;
     display: flex;
     justify-content: space-evenly;
 }
@@ -160,4 +174,21 @@ form {
 .is-invalid {
     border: 1px solid #ff0000 !important;
     background-color: rgba(255, 0, 0, 0.18) !important;
+}
+
+.site-logo {
+    position: absolute;
+    z-index: 2;
+    top: 7rem;
+    right: 13rem;
+    display: block;
+    width: 400px;
+    height: auto;
+    margin: 0 auto 20px;
+    object-fit: contain;
+}
+
+.footer-end {
+    text-align: center;
+    padding: 30px;
 }

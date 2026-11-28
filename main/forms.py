@@ -7,7 +7,6 @@ from .models import DesignRequest, Category
 
 
 class CustomUserCreationForm(UserCreationForm):
-    """Форма регистрации нового пользователя с серверной валидацией."""
 
     error_css_class = 'is-invalid'
     required_css_class = 'is-required'
@@ -84,7 +83,6 @@ class CustomUserCreationForm(UserCreationForm):
 
 
 class DesignRequestForm(forms.ModelForm):
-    """Форма создания новой заявки на дизайн."""
 
     error_css_class = 'is-invalid'
 
@@ -114,7 +112,6 @@ class DesignRequestForm(forms.ModelForm):
 
 
 class ChangeStatusForm(forms.ModelForm):
-    """Форма изменения статуса заявки администратором."""
 
     error_css_class = 'is-invalid'
 
@@ -157,7 +154,6 @@ class ChangeStatusForm(forms.ModelForm):
 
 
 class CategoryForm(forms.ModelForm):
-    """Форма добавления категории с проверкой уникальности без учета регистра."""
 
     class Meta:
         model = Category
